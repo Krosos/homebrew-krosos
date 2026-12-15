@@ -3,8 +3,8 @@
 # (github.com/Krosos/homebrew-krosos, Casks/krosos.rb) on each release,
 # substituting the `version` and `sha256` lines. Edit here, not in the tap.
 cask "krosos" do
-  version "2026.12.14"
-  sha256 "e7d76789c351ce8290de598856142abd9be7affd1fec8ea54620322e13d2fc84"
+  version "2026.12.15"
+  sha256 "f70ed82f257cc204835c79e3c93d61158b460162a4583c0b68798042580d953e"
 
   url "https://github.com/Krosos/homebrew-krosos/releases/download/v#{version}/Krosos-#{version}-macos.zip"
   name "Krosos"
